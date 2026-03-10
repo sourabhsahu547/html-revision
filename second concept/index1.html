@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style2.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>MINI SHOPLING CARD</h1>
+    <div class="product">
+        <div class="card">
+            <h3>Mobile</h3>
+            <p>price:15000</p>
+            <button onclick="addToCart('Mobile',15000)">Add to CARD</button>
+        </div>
+        <div class="card">
+      <h3>Laptop</h3>
+      <p>Price: ₹50000</p>
+      <button onclick="addToCart('Laptop',50000)">Add to Cart</button>
+    </div>
+       <div class="card">
+      <h3>Headphones</h3>
+      <p>Price: ₹2000</p>
+      <button onclick="addToCart('Headphones',2000)">Add to Cart</button>
+    </div>
+
+    </div>
+    <!-- //card section -->
+     <h2>card section</h2>
+     <ul id="cartItems"></ul>
+     <h3>Total Price: ₹<span id="total">0</span></h3
+  <h2>Checkout</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="username" placeholder="Enter your name" />
+    <button type="submit">Place Order</button>
+  </form>
+    <script src="script2.js"></script>
+</body>
+</html>
